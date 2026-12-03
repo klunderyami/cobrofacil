@@ -1,0 +1,3 @@
+# Política de privacidad de CobroFácil
+CobroFácil no recopila, transmite ni comparte datos personales. Toda la información (clientes, montos, abonos) se guarda únicamente en tu dispositivo. No usamos cuentas, rastreadores, publicidad ni servidores. Puedes borrar todo desde el botón "Borrar datos" o desinstalando la app. Al enviar un recordatorio, se abre WhatsApp o la hoja de compartir de iOS; ese envío se rige por las políticas de esas apps.
+Contacto: TU_CORREO@ejemplo.com
